@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#screen{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 20px;
+    flex-direction: column;
+    background-color: blue
+}
+#time{
+    display: flex;
+    font-size: 5rem;
+    color: white;
+    font-family: monospace;
+}
+#btn{
+    display: flex;
+    gap: 30px;
+}
+#start{
+    height: 50px;
+    width: 110px;
+    border-radius: 7px;
+    font-size: 1.5rem;
+    background-color: aqua;
+    color: black;
+    cursor: pointer;
+    transition: .3s;
+}
+#stop{
+    height: 50px;
+    width: 110px;
+    border-radius: 7px;
+    font-size: 1.5rem;
+    background-color: aqua;
+    color: black;
+    cursor: pointer;
+    transition: .3s;
+}
+#reset{
+    height: 50px;
+    width: 110px;
+    border-radius: 7px;
+    font-size: 1.5rem;
+    background-color: aqua;
+    color: black;
+    cursor: pointer;
+    transition: .3s;
+}
+#start:hover{
+    scale: 1.2;
+    background-color: rgba(127, 255, 212, 0.549)
+}
+#stop:hover{
+    scale: 1.2;
+    background-color: rgba(127, 255, 212, 0.549)
+}
+#reset:hover{
+    scale: 1.2;
+    background-color: rgba(127, 255, 212, 0.549)
+}
+#start:active{
+    scale: 0.9;
+    background-color: rgba(0, 229, 255, 0.477)
+}
+#stop:active{
+    scale: 0.9;
+    background-color: rgba(0, 229, 255, 0.477)
+}
+
+#reset:active{
+    scale: 0.9;
+    background-color: rgba(0, 229, 255, 0.477)
+}
+
